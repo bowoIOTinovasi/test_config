@@ -1,0 +1,17 @@
+{
+  "devices": [
+    {
+      "name": "WATER LEAK",
+      "ieee": "0ceff6fffe1bb05f",
+      "enabled": true,
+      "config": {
+        "temp_high": 2100,
+        "temp_low": 1700,
+        "schedule": [
+          { "start": "07:00", "end": "09:00" },
+          { "start": "18:00", "end": "22:00" }
+        ]
+      }
+    }
+  ]
+}
